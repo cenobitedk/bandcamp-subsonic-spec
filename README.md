@@ -2,7 +2,7 @@
 
 Bandcamp does not publish a method list for its Subsonic beta. This repo records what `https://bandcamp.com/api/subsonic` actually did on **2 December 2026**, checked with a Fan Settings username and password against the OpenSubsonic 1.16.1 method list.
 
-The reference is [docs/bandcamp-subsonic-api.md](docs/bandcamp-subsonic-api.md).
+The reference is [bandcamp-subsonic-api.md](bandcamp-subsonic-api.md).
 
 The server identifies itself as `BandcampServer` 1.0, protocol `1.16.1`, `openSubsonic: true`. It advertises no OpenSubsonic extensions. These are the rules a client has to follow:
 
